@@ -1,0 +1,41 @@
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.testimonial-card {
+  padding: 4rem;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.testimonial-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.author-name {
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.author-role {
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

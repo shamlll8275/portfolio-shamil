@@ -1,0 +1,51 @@
+.process-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  padding-left: 3rem;
+}
+
+.process-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background: var(--text);
+  opacity: 0.1;
+}
+
+.process-step {
+  display: flex;
+  gap: 3rem;
+  position: relative;
+}
+
+.step-number {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent);
+  position: absolute;
+  left: -3.7rem;
+  background: var(--background);
+  padding: 0.5rem 0;
+}
+
+.step-content h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-content p {
+  font-size: 1.1rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .process-timeline {
+    padding-left: 2.5rem;
+  }
+}
